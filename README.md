@@ -1,5 +1,5 @@
 ### 👋 Hi, I’m @samyAkchiche<br>
-I'm a Front-End Web Developer with a passion for creating impactful applications that solve real-world problems.  
+I'm a Full-Stack Web Developer with a passion for creating impactful applications that solve real-world problems.  
 
 - 🔭 **Currently Working On:** AnalyseMe: A resume analyser.
 - 🌱 **Learning:** TypeScript.
