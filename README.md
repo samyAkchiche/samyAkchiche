@@ -3,7 +3,7 @@ I'm a Full-Stack Web Developer with a passion for creating impactful application
 
 - 🔭 **Currently Working On:** AnalyseMe: A resume analyser.
 - 🌱 **Learning:** Express.JS.
-- 🎯 **Goals:** To refine my front-end development skills and contribute to meaningful open-source projects.  
+- 🎯 **Goals:** To refine my Full-stack development skills and contribute to meaningful open-source projects.  
 
 📫 How to reach me: samyakchiche04@gmail.com <br/>
 🌐 Check out [My Portfolio](https://samyakchiche.netlify.app/)
