@@ -2,7 +2,7 @@
 I'm a Full-Stack Web Developer with a passion for creating impactful applications that solve real-world problems.  
 
 - 🔭 **Currently Working On:** AnalyseMe: A resume analyser.
-- 🌱 **Learning:** TypeScript.
+- 🌱 **Learning:** Express.JS.
 - 🎯 **Goals:** To refine my front-end development skills and contribute to meaningful open-source projects.  
 
 📫 How to reach me: samyakchiche04@gmail.com <br/>
